@@ -4228,35 +4228,35 @@ __metadata:
   languageName: node
   linkType: hard
 
-"flow-estree@npm:0.340.0":
-  version: 0.340.0
-  resolution: "flow-estree@npm:0.340.0"
-  checksum: 10c0/3f62b7e47d1b1c0a94e84916869bdeaf1f669e4fd3718df16a738ee1a80a6bbd5eb162f4a6649a1d9bb660ccf969d75138b27ae087622d18bf7eca857aad5587
+"flow-estree@npm:0.342.0":
+  version: 0.342.0
+  resolution: "flow-estree@npm:0.342.0"
+  checksum: 10c0/66d538a0aaa80a4dc3b7e10940b15498b40c011565490a80c0994c81b206b89245b76ebc7b2170a8038b991e328f2e2fd77871a81d3ba24fef9eafd90b434ee9
   languageName: node
   linkType: hard
 
-"flow-parser@npm:^0.340.0":
-  version: 0.340.0
-  resolution: "flow-parser@npm:0.340.0"
+"flow-parser@npm:^0.342.0":
+  version: 0.342.0
+  resolution: "flow-parser@npm:0.342.0"
   dependencies:
-    flow-estree: "npm:0.340.0"
-  checksum: 10c0/b3bd76c1999dfb7e85a8fa9e961a6bf04247cd74d8eaf52e93801fdbf0be5a192892ed9d9e21ff9e9c41b113fb70ed47a9868905dc2711e3496d2dd81b7902d5
+    flow-estree: "npm:0.342.0"
+  checksum: 10c0/c3d78c96c41838b22b13d59d1ec47990335af1e6a6b8c334128792713ef67d996bcdfff6dac244f109650b556636c2a40b29a08278d6d2eb6ce6f6fbb9e94ef0
   languageName: node
   linkType: hard
 
 "flow-remove-types@npm:^2.322.0":
-  version: 2.340.0
-  resolution: "flow-remove-types@npm:2.340.0"
+  version: 2.342.0
+  resolution: "flow-remove-types@npm:2.342.0"
   dependencies:
     flow-enums-runtime: "npm:^0.0.6"
-    flow-parser: "npm:^0.340.0"
+    flow-parser: "npm:^0.342.0"
     pirates: "npm:^3.0.2"
     source-map-support: "npm:^0.5.21"
     vlq: "npm:^0.2.1"
   bin:
     flow-node: flow-node
     flow-remove-types: flow-remove-types
-  checksum: 10c0/66280dbe5f6ec275e6907013a2d4f8b20f6399f190c5b07fe4e2b7f4583010edabc19b69f95c2ed42ec48ef2d0088d5287b13d9662b813a2a0980091efdfdd5f
+  checksum: 10c0/4928cf61fe4c94996823c8cd4984e3bdf82d4ee2f7a029a7791ddc5985051cad16cc377c1758f3acc1112a508a0182ab6829093a52d7f254fb919d5d9095dc8a
   languageName: node
   linkType: hard
 
