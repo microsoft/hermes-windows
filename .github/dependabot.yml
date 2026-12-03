@@ -45,6 +45,9 @@ updates:
   groups:
     github-actions:
       patterns: ["*"]
+    security-updates:
+      applies-to: security-updates
+      patterns: ["*"]
   schedule:
     interval: "weekly"
   labels:
