@@ -55,8 +55,6 @@ try {
   patterns and keep changes focused on the requested behavior.
 - Preserve unrelated working-tree changes. Do not clean, reset, restore, or
   rewrite user changes unless explicitly asked.
-- Do not create commits, push branches, or open pull requests unless explicitly
-  requested.
 - After a material change, run the narrowest relevant build or test first, then
   broaden validation when the change warrants it. Report failures and skipped
   validation explicitly.
