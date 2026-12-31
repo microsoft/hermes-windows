@@ -48,11 +48,11 @@
   ],
   "resolutions": {
     "deepmerge@npm:^4.3.1": "patch:deepmerge@npm%3A4.3.1#../../../.yarn/patches/deepmerge-npm-4.3.1-prototype-poisoning.patch",
-    "glob@npm:^10.4.1": "^14.0.3",
-    "glob@npm:^13.0.6": "^14.0.3",
+    "glob@npm:^10.4.1": "^14.0.6",
+    "glob@npm:^13.0.6": "^14.0.6",
     "lodash": "^4.18.1",
-    "minimatch@npm:^9.0.4": "^11.0.1",
-    "minimatch@npm:^10.2.2": "^11.0.1",
+    "minimatch@npm:^9.0.4": "^11.0.22",
+    "minimatch@npm:^10.2.2": "^11.0.22",
     "patch-package/tmp": "^0.2.7"
   }
 }
